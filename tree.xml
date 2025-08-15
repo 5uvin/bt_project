@@ -1,0 +1,14 @@
+<root main_tree_to_execute="MainTree">
+    <BehaviorTree ID="MainTree">
+        <Sequence name="main_sequence">
+            <NavigateTo location="Room"/>
+            <CheckDoorIsOpen door_open="true"/>
+            <OpenDoor/>
+            <NavigateTo location="Fridge"/>
+            <CheckDoorIsOpen door_open="true"/>
+            <OpenDoor/>
+            <PickApple/>
+            <ExitRoom/>
+        </Sequence>
+    </BehaviorTree>
+</root>
