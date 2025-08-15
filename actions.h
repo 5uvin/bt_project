@@ -73,6 +73,16 @@ public:
     }
 };
 
+class EnterRoom : public DummyAction {
+public:
+    using DummyAction::DummyAction;
+    NodeStatus tick() override {
+        std::cout << "Entering the room..." << std::endl;
+        return NodeStatus::SUCCESS;
+    }
+};
+
+
 class FindApple : public DummyAction {
 public:
     using DummyAction::DummyAction;

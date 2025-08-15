@@ -9,6 +9,7 @@ int main()
     factory.registerNodeType<NavigateTo>("NavigateTo");
     factory.registerNodeType<CheckDoorIsOpen>("CheckDoorIsOpen");
     factory.registerNodeType<OpenDoor>("OpenDoor");
+    factory.registerNodeType<EnterRoom>("EnterRoom");
     // factory.registerNodeType<OpenFridge>("OpenFridge");
     factory.registerNodeType<FindApple>("FindApple");
     factory.registerNodeType<PickApple>("PickApple");

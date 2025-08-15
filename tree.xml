@@ -6,14 +6,16 @@
                 <CheckDoorIsOpen door_open="true"/>
                 <OpenDoor/>
             </Fallback>
+            <EnterRoom/>
             <NavigateTo location="Fridge"/>
-            <Fallback name="Check_Room_Door">
+            <Fallback name="Check_Fridge_Door">
                 <CheckDoorIsOpen door_open="true"/>
                 <OpenDoor/>
             </Fallback>
             <FindApple/>
             <PickApple/>
             <CloseDoor/>
+            <NavigateTo location="Room"/>
             <ExitRoom/>
         </Sequence>
     </BehaviorTree>
