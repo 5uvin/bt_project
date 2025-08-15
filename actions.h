@@ -91,6 +91,15 @@ public:
     }
 };
 
+class CloseDoor : public DummyAction {
+public:
+    using DummyAction::DummyAction;
+    NodeStatus tick() override {
+        std::cout << "Closing the door..." << std::endl;
+        return NodeStatus::SUCCESS;
+    }
+};
+
 class ExitRoom : public DummyAction {
 public:
     using DummyAction::DummyAction;

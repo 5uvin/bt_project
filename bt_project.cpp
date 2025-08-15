@@ -12,6 +12,7 @@ int main()
     // factory.registerNodeType<OpenFridge>("OpenFridge");
     factory.registerNodeType<FindApple>("FindApple");
     factory.registerNodeType<PickApple>("PickApple");
+    factory.registerNodeType<CloseDoor>("CloseDoor");
     factory.registerNodeType<ExitRoom>("ExitRoom");
 
     // Load the XML tree
