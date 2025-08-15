@@ -2,11 +2,15 @@
     <BehaviorTree ID="MainTree">
         <Sequence name="main_sequence">
             <NavigateTo location="Room"/>
-            <CheckDoorIsOpen door_open="true"/>
-            <OpenDoor/>
+            <Fallback name="Check_Room_Door">
+                <CheckDoorIsOpen door_open="true"/>
+                <OpenDoor/>
+            </Fallback>
             <NavigateTo location="Fridge"/>
-            <CheckDoorIsOpen door_open="true"/>
-            <OpenDoor/>
+            <Fallback name="Check_Room_Door">
+                <CheckDoorIsOpen door_open="true"/>
+                <OpenDoor/>
+            </Fallback>
             <PickApple/>
             <ExitRoom/>
         </Sequence>
