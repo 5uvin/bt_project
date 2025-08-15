@@ -73,14 +73,14 @@ public:
     }
 };
 
-// class OpenFridge : public DummyAction {
-// public:
-//     using DummyAction::DummyAction;
-//     NodeStatus tick() override {
-//         std::cout << "Opening the fridge..." << std::endl;
-//         return NodeStatus::SUCCESS;
-//     }
-// };
+class FindApple : public DummyAction {
+public:
+    using DummyAction::DummyAction;
+    NodeStatus tick() override {
+        std::cout << "Looking for the apple..." << std::endl;
+        return NodeStatus::SUCCESS;
+    }
+};
 
 class PickApple : public DummyAction {
 public:

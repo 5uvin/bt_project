@@ -11,6 +11,7 @@
                 <CheckDoorIsOpen door_open="true"/>
                 <OpenDoor/>
             </Fallback>
+            <FindApple/>
             <PickApple/>
             <ExitRoom/>
         </Sequence>
